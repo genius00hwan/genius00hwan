@@ -1,6 +1,6 @@
 
 
-[이력서 보기](https://genius00hwan.github.io/genius00hwan/) · [포트폴리오 PDF](https://genius00hwan.github.io/genius00hwan/portfolio.pdf)
+[이력서 보기](https://genius00hwan.github.io/genius00hwan/) · [이력서 PDF · v1.0](https://genius00hwan.github.io/genius00hwan/resume.pdf) · [포트폴리오 PDF · v1.0](https://genius00hwan.github.io/genius00hwan/portfolio.pdf)
 # Hello Human 
 ## 김수환 | SW 개발자
 

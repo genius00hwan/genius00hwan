@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "date": "2026-12-27",
+  "resumeSource": "resume.html (author-maintained HTML)",
+  "portfolioSource": "Figma version 2437573152856807277",
+  "files": {
+    "resume.pdf": {
+      "pages": 2,
+      "bytes": 86812,
+      "sha256": "8f6454cd2832ca7cca68b8c2fbbc1b98046828312bb1a4e0b36197d09e37a4a8"
+    },
+    "portfolio.pdf": {
+      "pages": 12,
+      "bytes": 8772206,
+      "sha256": "92a42f822c18f37d7516189bf2416cafb34c93db84d279d645f5c0bb86780791"
+    }
+  }
+}
